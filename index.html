@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grão & Aroma - Cafeteria Artesanal</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        .navbar { background-color: #3e2723; }
+        .navbar .nav-link, .navbar-brand { color: #fff !important; }
+        .navbar .nav-link.active { background-color: #d7ccc8; color: #3e2723 !important; border-radius: 6px; }
+        .section-title { color: #3e2723; font-weight: 700; }
+        .text-colored { color: #8d6e63; }
+        .bg-light-brown { background-color: #f5f0ed; }
+        .carousel-item img { height: 480px; object-fit: cover; }
+        .nav-cardapio .nav-link { color: #3e2723; font-weight: 600; }
+        .nav-cardapio .nav-link.active { background-color: #3e2723; color: #fff; }
+        .btn-brown { background-color: #3e2723; color: #fff; }
+        .btn-brown:hover { background-color: #5d4037; color: #fff; }
+        .social-links li { list-style: none; display: inline; }
+        .social-links a { text-decoration: none; }
+    </style>
+</head>
+<body>
+    <header class="navbar navbar-expand-lg sticky-top p-3" id="cabecalho">
+        <div class="container">
+            <a class="navbar-brand fs-4 fw-bold" href="#"><i class="bi bi-cup-hot-fill me-2"></i>Grão & Aroma</a>
+            <button class="navbar-toggler bg-light" type="button" data-bs-toggle="collapse" data-bs-target="#menu-navegacao">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <nav class="navbar-collapse collapse justify-content-end" id="menu-navegacao">
+                <ul class="nav nav-pills d-block d-md-flex mt-2 mt-lg-0">
+                    <li class="nav-item fw-bold"><a href="#sobre" class="nav-link active"><i class="bi bi-house-door me-1"></i>Sobre a cafeteria</a></li>
+                    <li class="nav-item fw-bold"><a href="#eventos" class="nav-link"><i class="bi bi-calendar-check me-1"></i>Experiências</a></li>
+                    <li class="nav-item fw-bold"><a href="#cardapio" class="nav-link"><i class="bi bi-card-text me-1"></i>Nosso cardápio</a></li>
+                    <li class="nav-item fw-bold"><a href="#contato" class="nav-link"><i class="bi bi-chat-left-text me-1"></i>Fale conosco</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div data-bs-spy="scroll" data-bs-target="#cabecalho" data-bs-smooth-scroll="true">
+        <section id="sobre">
+            <div class="carousel slide" data-bs-ride="carousel" id="carousel">
+                <div class="carousel-inner">
+                    <div class="carousel-item active" data-bs-interval="3000">
+                        <img src="https://picsum.photos/id/425/1400/500"class="d-block w-100" alt="Grãos de café">
+                    </div>
+                    <div class="carousel-item" data-bs-interval="3000">
+                        <img src="./imagens/xicara-02.jpg"class="d-block w-100" alt="Xícara de café">
+                    </div>
+                    <div class="carousel-item" data-bs-interval="3000">
+                        <img src="./imagens/preparo-cafe.jpg"class="d-block w-100" alt="Preparo artesanal">
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carousel" data-bs-slide="prev"><span class="carousel-control-prev-icon"></span></button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carousel" data-bs-slide="next"><span class="carousel-control-next-icon"></span></button>
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#carousel" data-bs-slide-to="0" class="active"></button>
+                    <button type="button" data-bs-target="#carousel" data-bs-slide-to="1"></button>
+                    <button type="button" data-bs-target="#carousel" data-bs-slide-to="2"></button>
+                </div>
+            </div>
+
+            <div class="py-5">
+                <div class="container">
+                    <div class="row align-items-center">
+                        <div class="col-md-5">
+                            <img src="https://picsum.photos/id/800/500"class="d-block w-100 rounded shadow-sm" alt="Ambiente">
+                        </div>
+                        <div class="col-md-7 mt-3 mt-md-0">
+                            <h2 class="section-title">Sobre <span class="text-colored">a cafeteria</span></h2>
+                            <p>Selecionamos grãos especiais de pequenos produtores com torra artesanal semanal para garantir frescor e aroma em cada xícara.</p>
+                            <h3 class="section-title h4">Sobre <span class="text-colored">o espaço</span></h3>
+                            <p>Um ambiente acolhedor pensado para uma pausa tranquila, reuniões ou trabalho remoto com Wi-Fi rápido.</p>
+                            <ul>
+                                <li>Grãos 100% Arábica de origem controlada</li>
+                                <li>Métodos filtrados preparados na hora</li>
+                                <li>Confeitaria artesanal produzida diariamente</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="eventos" class="py-5 bg-light-brown">
+            <div class="container">
+                <h2 class="section-title text-center mb-4">Para todas <span class="text-colored">as ocasiões</span></h2>
+                <div class="row g-4">
+                    <div class="col-md-4">
+                        <img src="https://picsum.photos/id/800/500" alt="Degustação" class="d-block w-100 rounded mb-2">
+                        <h3 class="section-title text-colored fs-5"><i class="bi bi-cup-straw me-1"></i>Degustação guiada</h3>
+                        <p>Sessões semanais com nossos baristas para explorar notas sensoriais e perfis de torra.</p>
+                    </div>
+                    <div class="col-md-4">
+                        <img src="https://picsum.photos/800/500" alt="Brunch" class="d-block w-100 rounded mb-2">
+                        <h3 class="section-title text-colored fs-5"><i class="bi bi-people-fill me-1"></i>Brunch de fim de semana</h3>
+                        <p>Combos completos com pães de fermentação natural, bolos caseiros e cafés especiais.</p>
+                    </div>
+                    <div class="col-md-4">
+                        <img src="./imagens/ambiente-loja.jpg" alt="Coworking" class="d-block w-100 rounded mb-2">
+                        <h3 class="section-title text-colored fs-5"><i class="bi bi-laptop me-1"></i>Espaço coworking</h3>
+                        <p>Mesas amplas com tomadas individuais e ambiente climatizado para trabalhar com conforto.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+                <section id="cardapio" class="py-5">
+            <div class="container">
+                <h2 class="section-title text-center mb-5">Nosso <span class="text-colored">cardápio</span></h2>
+                <div class="row">
+                    <aside class="col-md-3 mb-3">
+                        <nav class="nav nav-pills flex-column nav-cardapio">
+                            <button type="button" data-bs-toggle="tab" data-bs-target="#cafes-quentes" class="fw-bold text-start nav-link active">Cafés quentes</button>
+                            <button type="button" data-bs-toggle="tab" data-bs-target="#bebidas-geladas" class="fw-bold text-start nav-link">Bebidas geladas</button>
+                            <button type="button" data-bs-toggle="tab" data-bs-target="#salgados" class="fw-bold text-start nav-link">Salgados e pães</button>
+                            <button type="button" data-bs-toggle="tab" data-bs-target="#doces" class="fw-bold text-start nav-link">Doces e bolos</button>
+                        </nav>
+                    </aside>
+                    <div class="col-md-9">
+                        <div class="tab-content">
+                            <div class="tab-pane active" id="cafes-quentes">
+                                <div class="row g-3">
+                                    <div class="col-md-4">
+                                        <img class="d-block w-100 rounded" src="./imagens/cafe-expresso.jpg" alt="Espresso">
+                                        <h5 class="text-colored fw-bold mt-2">Espresso Clássico</h5>
+                                        <p>Extração encorpada com crema aveludada e notas de chocolate amargo.</p>
+                                    </div>
+                                    <div class="col-md-4">
+                                        <img class="d-block w-100 rounded" src="./imagens/cappucino.jpg" alt="Cappuccino">
+                                        <h5 class="text-colored fw-bold mt-2">Cappuccino Cremoso</h5>
+                                        <p>Espresso duplo com leite vaporizado na temperatura ideal e toque de cacau.</p>
+                                    </div>
+                                    <div class="col-md-4">
+                                        <img class="d-block w-100 rounded" src="./imagens/aromatica.jpg" alt="Filtrado">
+                                        <h5 class="text-colored fw-bold mt-2">Filtrado V60</h5>
+                                        <p>Bebida limpa e aromática destacando a acidez equilibrada do grão.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="tab-pane" id="bebidas-geladas">
+                                <div class="row g-3">
+                                    <div class="col-md-4">
+                                        <img class="d-block w-100 rounded" src="./imagens/aromatica-fresca.jpg" alt="Cold Brew">
+                                        <h5 class="text-colored fw-bold mt-2">Cold Brew</h5>
+                                        <p>Infusão a frio por 16 horas, refrescante e naturalmente adocicado.</p>
+                                    </div>
+                                    <div class="col-md-4">
+                                        <img class="d-block w-100 rounded" src="./imagens/expresso-gelado.jpg" alt="Iced Latte">
+                                        <h5 class="text-colored fw-bold mt-2">Iced Vanilla Latte</h5>
+                                        <p>Espresso gelado com leite cremoso e extrato natural de baunilha.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="tab-pane" id="salgados">
+                                <div class="row g-3">
+                                    <div class="col-md-4">
+                                        <img class="d-block w-100 rounded" src="https://picsum.photos/800/500" alt="Croissant">
+                                        <h5 class="text-colored fw-bold mt-2">Croissant Artesanal</h5>
+                                        <p>Massa folhada crocante por fora e macia por dentro com manteiga pura.</p>
+                                    </div>
+                                    <div class="col-md-4">
+                                        <img class="d-block w-100 rounded" src="https://picsum.photos/800/500" alt="Pão de queijo">
+                                        <h5 class="text-colored fw-bold mt-2">Pão de Queijo Canastra</h5>
+                                        <p>Assado na hora com queijo curado da Serra da Canastra.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="tab-pane" id="doces">
+                                <div class="row g-3">
+                                    <div class="col-md-4">
+                                        <img class="d-block w-100 rounded" src="https://picsum.photos/800/500" alt="Cheesecake">
+                                        <h5 class="text-colored fw-bold mt-2">Cheesecake de Frutas Vermelhas</h5>
+                                        <p>Base crocante, creme suave e calda artesanal de frutas vermelhas.</p>
+                                    </div>
+                                    <div class="col-md-4">
+                                        <img class="d-block w-100 rounded" src="https://picsum.photos/800/500" alt="Brownie">
+                                        <h5 class="text-colored fw-bold mt-2">Brownie Belga</h5>
+                                        <p>Chocolate meio amargo intenso com nozes tostadas.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contato" class="py-5 bg-light-brown">
+            <div class="container">
+                <h2 class="section-title text-center mb-4">Fale <span class="text-colored">conosco</span></h2>
+                <div class="row">
+                    <div class="col-md-7 mb-5">
+                        <form>
+                            <div class="mb-3">
+                                <label for="nome" class="form-label fw-bold text-colored">Seu nome</label>
+                                <input type="text" id="nome" class="form-control" required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="email" class="form-label fw-bold text-colored">Seu e-mail</label>
+                                <input type="email" id="email" class="form-control" required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="telefone" class="form-label fw-bold text-colored">Seu telefone (opcional)</label>
+                                <input type="tel" id="telefone" class="form-control">
+                            </div>
+                            <div class="mb-3">
+                                <label for="mensagem" class="form-label fw-bold text-colored">Sua mensagem</label>
+                                <textarea class="form-control" id="mensagem" rows="4" required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-brown fw-bold">Enviar</button>
+                        </form>
+                    </div>
+                    <div class="col-md-5">
+                        <h3 class="section-title fs-4 text-colored"><i class="bi bi-hand-thumbs-up-fill me-1"></i>Redes sociais</h3>
+                        <ul class="social-links ps-0">
+                            <li class="fs-4 me-3"><a href="#" class="text-colored"><i class="bi bi-facebook"></i></a></li>
+                            <li class="fs-4 me-3"><a href="#" class="text-colored"><i class="bi bi-instagram"></i></a></li>
+                            <li class="fs-4"><a href="#" class="text-colored"><i class="bi bi-whatsapp"></i></a></li>
+                        </ul>
+                        <h3 class="section-title fs-4 text-colored mt-4"><i class="bi bi-cursor-fill me-1"></i>Endereço</h3>
+                        <p>Rua dos Cafés Especiais, nº 145, Bairro Centro - São Paulo - SP</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+
